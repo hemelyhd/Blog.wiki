@@ -7,6 +7,8 @@ Durch viel Recherche zuhause konnten wir uns ein Bild von den Programmen machen 
 ### 28.08. Di
 Nach weiterer Recherche und dem Erstellen einer Weltraumwelt, haben wir einen ersten Actor in diese gesetzt: Eine Sausage! An dieser haben wir unsere ersten Codes angewendet und ein bisschen herumprobiert. Dabei haben uns auch die Ersten Schritte aus dem Informatikbuch, welches wir uns beide zum lernen ausgeliehen haben geholfen. Desweiteren haben wir eine Raktete in die Welt gesetzt und ihr erstmal eine konstante Bewegung gegeben, sodass sie immer von Weltrand zu Weltrand fliegt. Dafür haben wir die Codes if ... move() und turn() benutzt. Ein Problem, das besteht ist, das wir nicht wissen wie wir den Actor in der Welt behalten, bis jetzt mussten wir ihn immer neu mit in die Welt ziehen. 
 
+
+
 ### 04.09.
 Wir haben eine Lösung für unser Problem gefunden! Es war nicht möglich einen Actor mit Rechtsklick und "Save the World" zu speichern, beziehungsweise war es das, man konnte es dann aber komischerweise nicht mehr ändern. Deshalb haben wir den Actor nun in der Programmierung der Welt mithilfe von prepare() verankert, sobald er sofort bei Entstehung der Welt an bestimmten Koordinaten erscheint. Langsam wird es immer einfacher das Programm und vor allem die Fehleremeldungen, die das Programm anzeigt, zu verstehen. Auch das Programm an sich wird frei nach unserem Motto "einfach drauflos probieren" immer transparenter und trotz anfänglicher starker Unverständnisse lernen wir aus Fehlern und kommen ganz gut voran. 
 
@@ -39,7 +41,7 @@ Wir haben heute probiert, das Problem aus der letzten Stunde zu lösen:
 Zuerst haben wir den Code delay verwendet, dieser hat jedoch das komplette Spiel verzögert. Im Internet und teilweise auch im Buch sind wir auf geeignete Codes gestoßen, diese konnten wir jedoch nicht verwenden, weil wir eine andere Version von Greenfoot haben und sie sich so nicht überschreiben lassen. Ein Versionswechsel wäre in Zukunft auch eine Lösung für viele Probleme. 
 
 ### 12.11. Montag 
-Wie in den letzten Stunden, haben wir mit unserem Programm gekämpft, welches sobald eine Explosion entsteht, das Spiel haken lässt und mehrere Explosionen entstehen, wenn sich die Sausage weiterbewegt und erneuert auf eine Rakete trifft. In diesen Fällen wurden die Actor immer zu Greenfoot Füßen. Heute haben wir das Problem mit dem Code (??????) gelöst, der dafür sorgt, dass nur ein Bild entsteht und das Spiel danach normal weiterläuft ohne zu haken.
+Wie in den letzten Stunden, haben wir mit unserem Programm gekämpft, welches sobald eine Explosion entsteht, das Spiel haken lässt und mehrere Explosionen entstehen, wenn sich die Sausage weiterbewegt und erneuert auf eine Rakete trifft. In diesen Fällen wurden die Actor immer zu Greenfoot Füßen. Heute haben wir das Problem mit folgendem Code gelöst, der dafür sorgt, dass nur ein Explosionsbild entsteht und das Spiel danach normal weiterläuft ohne zu haken.
 
 13.11. Dienstag 
 Emely allein (??)
