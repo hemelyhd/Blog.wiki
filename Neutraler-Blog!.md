@@ -4,14 +4,14 @@ Das Endergebnis soll ein Multiplayerspiel für zwei Personen sein, die jeweils d
 Kontrolle und Steuerung über eine Wurst haben und diese über den Bildschirm vorbei
 an sich bewegenden Hindernissen ins Ziel führen müssen. Der erste, der den „Zielteller“
 passiert, hat das Spiel gewonnen.
+ 
+[1.Schritt 1](#1)
 
-[1.Schritt 1] (#1)
+[2.Schritt 2](#2)
 
-[2.Schritt 2] (#2)
+[3.Schritt 3](#3)
 
-[3.Schritt 3] (#3)
-
-[4.Schritt 4] (#4)
+[4.Schritt 4](#4)
 
 <img width="691" alt="greenfoot2" src="https://user-images.githubusercontent.com/43174249/48954308-370c3c80-ef49-11e8-822b-60f891d1f418.png">
 
