@@ -16,7 +16,7 @@ Wurst bei Berührung für ein kurzen Moment schneller bewegen lässt. Bei Kontak
 dem Teller am oberen Spielrand erscheint Konfetti und das Spiel ist gewonnen und
 somit vorbei.
 
-Schritt 1
+### Schritt 1
 Zunächst wird ein Spielhintergrund erstellt auf dem sich die Akteure bewegen können. In
 diesem Fall handelt es sich um einen Weltraumhintergrund. Um diesen einzustellen wird
 in der Klasse von myWorld ein Bild festgelegt. Dieser Hintergrund ist bei den bereits
@@ -31,7 +31,7 @@ Als weitere Methode wird prepare () verwendet, die der Welt beim Starten des Spi
 vorgibt, den Inhalt der Methode prepare (), die darunter steht, vorzubereiten, also alle
 Objekte an die angegebene Stelle zu setzen. Mehr dazu in LINK SCHRITT 3 .
 
-Schritt 2
+### Schritt 2
 Nun werden 9 Objekt- Klassen erstellt, die im Spielgeschehen eine Rolle spielen.
 Folgende Klassen sind notwendig :
 *Bild von Klassen*
@@ -98,7 +98,7 @@ Bezeichnung „new“ wird dann ein neues Objekt mit dem definierten Bild auf di
 gesetzt. Die Zahlen geben jeweils den Ort an, an dem die Objekte auf der Welt
 erscheinen sollen.
 
-Schritt 4
+### Schritt 4
 Jetzt werden die einzelnen Actorklassen programmiert.
 Raketen :
 
@@ -208,10 +208,5 @@ hadParty = true also wahr ist.
 
 Confetti:
 Da die Aktion in der Plate-Klasse beschrieben wird, wird hier lediglich das Bild des Objektes eingeführt.
-
-Schritt 1: Konstante Objekte
-Schritt 2: Spieler
-Schritt 3: Kollision
-Schritt 4: Ende
 
 
