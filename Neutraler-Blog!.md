@@ -68,6 +68,8 @@ Als nächstes werden die Objekte der Klassen auf der Welt festgesetzt, damit die
 beim Starten der Spieloberfläche direkt an der gewünschten Stelle stehen. Hier wird nun
 die Methode prepare (), die in 1 schon eingeführt worden ist, wichtig.
 
+<img width="607" alt="bildschirmfoto 2018-11-23 um 18 17 43" src="https://user-images.githubusercontent.com/43174249/48955132-b8b19980-ef4c-11e8-8ccd-c9d967b77a89.png">
+
 Jede Actor Klasse, die von Anfang an einen festen Startpunkt hat wird hier aufgelistet
 und quasi von der Welt vorbereitet wenn diese erstellt wird. Zu den Actor Klassen mit
 den dazugehörigen Startpunkten gehören :
