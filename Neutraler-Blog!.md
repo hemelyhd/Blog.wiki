@@ -4,7 +4,10 @@ Das Endergebnis soll ein Multiplayerspiel für zwei Personen sein, die jeweils d
 Kontrolle und Steuerung über eine Wurst haben und diese über den Bildschirm vorbei
 an sich bewegenden Hindernissen ins Ziel führen müssen. Der erste, der den „Zielteller“
 passiert, hat das Spiel gewonnen.
-*Bild von Spiel*
+
+<img width="691" alt="greenfoot2" src="https://user-images.githubusercontent.com/43174249/48954308-370c3c80-ef49-11e8-822b-60f891d1f418.png">
+
+
 Dabei starten die Würste jeweils in einer Pfanne am unteren Rand des Bildschirmes und
 werden dann mit den Tasten w,a,d beziehungsweise für den zweiten Mitspieler mit den
 Pfeiltasten oben, rechts, links gesteuert. Um die den Zielweg zu erschweren, fliegen 8
