@@ -48,10 +48,15 @@ wurst-1295234/
 pan
 
 • Teller (Plate) ~ https://www.iconspng.com/image/2750/plain-grey-plate
+
 • Raketen (Rocket) ~ Aus den vorinstallierten Greenfoot- Bildern
+
 • Schwein (Bullet) ~ https://pixabay.com/de/schwein-tier-sau-2147992/
+
 • Yoda (Yoda) ~ https://de.kisspng.com/png-icsmru/
+
 • Explosion (Eyplosion) ~ http://deathbattle.wikia.com/wiki/File:Explosion.png
+
 • Konfetti ( Confetti) ~ http://aphmau.wikia.com/wiki/File:Events_Confetti.png
 
 Die letzte Klasse „Vorsichtig“ ist lediglich der Text, der bei einer Kollision erscheint und
@@ -146,7 +151,6 @@ Berührung für einen kurzen Moment schneller werden. Erreicht wird das durch ei
 einsetzt, wenn sich beide Objekte berühren und dazu führt , dass sich die Wurst danach 5 Pixel
 bewegt und nicht nur einen wie vorher .
 Mit der Methode Steuerung () werden die Variablen nun erklärt, also was passiert wenn eben diese
-
 Tasten gedrückt werden. Hier steht nur , was die Tastenanschläge jeweils für eine Funktion
 beziehungsweise Aktion hervorrufen.
 MoveKey : bewegt sich einen Pixel bei Tastenanschlag
@@ -174,7 +178,6 @@ if (isTouching(Rocket.class) && !Explosion)
 geregelt. Der Inhalt der if- Methode wird also nur abgerufen, wenn es noch keine Explosion gab.
 
 Explosion:
-
 Die Explosion wird in wieder wie gewohnt in einer extra Klasse festgelegt.
 Yoda:
 Unmittelbar zu dem Vorgang der Kollision gehört also auch das Bild von Yoda, dass dabei erscheint.
@@ -185,14 +188,14 @@ Yoda- Klasse geschrieben. Erneut wird also nur die Größe von 200x200 festgeleg
 Text: „ Vorsichtig sein du musst“
 
 Nur bei dem Yoda bleibt es aber nicht, denn dazu soll noch ein Text erscheinen. Dieser Text wird in
-einer neuen Klasse mit Namen „Vorsichtg“ definiert. Um überhaupt auf Farben zugreifen zu können
+einer neuen Klasse mit Namen „Vorsichtig“ definiert. Um überhaupt auf Farben zugreifen zu können
 wird in dem Part mit der Überschrift „Imports“ mit „Java.awt.color“ auf die voreingestellten regulären
 Farben von Java zurückgegriffen, die für die Schrift benötigt wird.
 In der Act- Methode wird der Text wie ein Bild behandelt. Dabei wird der Text geschrieben und die
 Größe festgesetzt. Danach werden die Farben verwendet, die durch den Import dargelegt werden.
 Color.WHITE beschreibt dabei die Schriftfarbe an sich, während Color.BLACK den Umriss der weißen
-
 Buchstaben bedeutet.
+
 Wo der Text genau erscheint wurde in der if- Methode der Sausage- Klasse festgelegt.
 Siehe collision() in Sausage
 Die Aktion der Kollision ist somit programmiert und hat den oben genannten Ablauf. Nun ist geregelt,
