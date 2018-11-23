@@ -27,7 +27,8 @@ Wurst bei Berührung für ein kurzen Moment schneller bewegen lässt. Bei Kontak
 dem Teller am oberen Spielrand erscheint Konfetti und das Spiel ist gewonnen und
 somit vorbei.
 
-### Schritt 1
+### <a name="1"></a>Schritt 1: 
+
 Zunächst wird ein Spielhintergrund erstellt auf dem sich die Akteure bewegen können. In
 diesem Fall handelt es sich um einen Weltraumhintergrund. Um diesen einzustellen wird
 in der Klasse von myWorld ein Bild festgelegt. Dieser Hintergrund ist bei den bereits
@@ -44,7 +45,7 @@ Als weitere Methode wird prepare () verwendet, die der Welt beim Starten des Spi
 vorgibt, den Inhalt der Methode prepare (), die darunter steht, vorzubereiten, also alle
 Objekte an die angegebene Stelle zu setzen. Mehr dazu in LINK SCHRITT 3 .
 
-### Schritt 2
+### <a name="1"></a>Schritt 2:
 Nun werden 9 Objekt- Klassen erstellt, die im Spielgeschehen eine Rolle spielen.
 Folgende Klassen sind notwendig :
 *Bild von Klassen*
@@ -70,8 +71,9 @@ pan
 • Konfetti ( Confetti) ~ http://aphmau.wikia.com/wiki/File:Events_Confetti.png
 
 Die letzte Klasse „Vorsichtig“ ist lediglich der Text, der bei einer Kollision erscheint und
-hat somit kein Bild
-### Schritt 3
+hat somit kein Bild.
+
+### <a name="1"></a>Schritt 3:
 Als nächstes werden die Objekte der Klassen auf der Welt festgesetzt, damit die Actor
 beim Starten der Spieloberfläche direkt an der gewünschten Stelle stehen. Hier wird nun
 die Methode prepare (), die in 1 schon eingeführt worden ist, wichtig.
@@ -120,7 +122,7 @@ Bezeichnung „new“ wird dann ein neues Objekt mit dem definierten Bild auf di
 gesetzt. Die Zahlen geben jeweils den Ort an, an dem die Objekte auf der Welt
 erscheinen sollen.
 
-### Schritt 4
+### <a name="1"></a>Schritt 4:
 Jetzt werden die einzelnen Actorklassen programmiert.
 Raketen :
 <img width="611" alt="bildschirmfoto 2018-11-23 um 18 18 16" src="https://user-images.githubusercontent.com/43174249/48955283-6a50ca80-ef4d-11e8-86c9-678b93821c63.png">
