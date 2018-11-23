@@ -129,7 +129,7 @@ Raketen :
 In der Constructormethode wird die Größe für die Raketen eingestellt, die bei allen 30 x 20 beträgt.
 Dabei wird sich auf myWorld bezogen, die letztlich die Bilder der Objekte herausgibt.
 Dann wird in der Actmethode beschrieben, wie sich die Rakete bewegen soll und zwar sollen sich alle
-mit einer konstanten Geschwindigkeit quer über den Bildschirm bewegen. Diese Gesxwhindigkeit wird
+mit einer konstanten Geschwindigkeit quer über den Bildschirm bewegen. Diese Geschwindigkeit wird
 mit move (2) festgelegt. Wenn sie den Rand berühren sollen sie sich dann in die andere Richtung
 zurückbewegen, was mit der if- Methode geregelt wird, die besagt, dass wenn eine Rakete den Rand
 berührt sich um 90 Grad dreht.
@@ -185,7 +185,7 @@ beziehungsweise Aktion hervorrufen.
 MoveKey : bewegt sich einen Pixel bei Tastenanschlag
 Right Key : dreht sich um 5 Grad nach rechts
 LeftKey : dreht sich um 5 Grad nach links (355 Grad, weil sich das Objekt nur im Uhrzeigersinn
-drehen kann , und sich dann eben einmal fast komplett drehen muss. Beim drücken der Taste fällt das
+drehen kann , und sich dann eben einmal fast komplett drehen muss. (Beim drücken der Taste fällt das
 aber nicht auf)
 Welche Tasten das sind, wird in der myWorld Klasse festgelegt. Dabei wird die Reihenfolge der
 Variablen im Constructor der Sausage- Klasse berücksichtigt. Folglich ist MKey up/ w, LKey left/ a und
