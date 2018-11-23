@@ -5,6 +5,14 @@ Kontrolle und Steuerung über eine Wurst haben und diese über den Bildschirm vo
 an sich bewegenden Hindernissen ins Ziel führen müssen. Der erste, der den „Zielteller“
 passiert, hat das Spiel gewonnen.
 
+[1. Schritt 1](#1)
+
+[2. Schritt 2](#2)
+
+[3. Schritt 3](#3)
+
+[4. Schritt](#4)
+
 <img width="691" alt="greenfoot2" src="https://user-images.githubusercontent.com/43174249/48954308-370c3c80-ef49-11e8-822b-60f891d1f418.png">
 
 
@@ -19,7 +27,7 @@ Wurst bei Berührung für ein kurzen Moment schneller bewegen lässt. Bei Kontak
 dem Teller am oberen Spielrand erscheint Konfetti und das Spiel ist gewonnen und
 somit vorbei.
 
-### Schritt 1
+### <a name="1"></a>Schritt 1:
 Zunächst wird ein Spielhintergrund erstellt auf dem sich die Akteure bewegen können. In
 diesem Fall handelt es sich um einen Weltraumhintergrund. Um diesen einzustellen wird
 in der Klasse von myWorld ein Bild festgelegt. Dieser Hintergrund ist bei den bereits
