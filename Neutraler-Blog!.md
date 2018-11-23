@@ -444,8 +444,11 @@ Unmittelbar zu dem Vorgang der Kollision gehört also auch das Bild von Yoda, da
 Wann das Objekt wo erscheint, wird wie eben erläutert, in der Sausage Klasse beschrieben. Wie groß
 dieses Bild jedoch sein soll und dass es überhaupt zur Auswahl für die Welt steht wird in der eigenen
 Yoda- Klasse geschrieben. Erneut wird also nur die Größe von 200x200 festgelegt.
+<img width="624" alt="bildschirmfoto 2018-11-23 um 18 19 48" src="https://user-images.githubusercontent.com/43174249/48955567-d7189480-ef4e-11e8-9713-5aa52195ecb3.png">
 
 Text: „ Vorsichtig sein du musst“
+<img width="611" alt="bildschirmfoto 2018-11-23 um 18 19 56" src="https://user-images.githubusercontent.com/43174249/48955606-fca59e00-ef4e-11e8-90f0-ec5daf91b53c.png">
+
 
 Nur bei dem Yoda bleibt es aber nicht, denn dazu soll noch ein Text erscheinen. Dieser Text wird in
 einer neuen Klasse mit Namen „Vorsichtig“ definiert. Um überhaupt auf Farben zugreifen zu können
@@ -471,6 +474,8 @@ Auch hier ist es wichtig, dass das Konfetti nur einmal erscheint und sich nicht 
 && !hadParty
 verwendet. Also erscheint das Objekt eben nur, wenn der Befehl
 hadParty = true also wahr ist.
+
+<img width="621" alt="bildschirmfoto 2018-11-23 um 18 20 07" src="https://user-images.githubusercontent.com/43174249/48955630-13e48b80-ef4f-11e8-8141-acab2f22196a.png">
 
 Confetti:
 Da die Aktion in der Plate-Klasse beschrieben wird, wird hier lediglich das Bild des Objektes eingeführt.
