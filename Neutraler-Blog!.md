@@ -61,7 +61,7 @@ pan
 
 Die letzte Klasse „Vorsichtig“ ist lediglich der Text, der bei einer Kollision erscheint und
 hat somit kein Bild
-Schritt 3
+### Schritt 3
 Als nächstes werden die Objekte der Klassen auf der Welt festgesetzt, damit die Actor
 beim Starten der Spieloberfläche direkt an der gewünschten Stelle stehen. Hier wird nun
 die Methode prepare (), die in 1 schon eingeführt worden ist, wichtig.
