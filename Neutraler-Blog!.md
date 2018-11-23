@@ -33,7 +33,7 @@ Zunächst wird ein Spielhintergrund erstellt auf dem sich die Akteure bewegen k�
 diesem Fall handelt es sich um einen Weltraumhintergrund. Um diesen einzustellen wird
 in der Klasse von myWorld ein Bild festgelegt. Dieser Hintergrund ist bei den bereits
 vorinstallierten Varianten bei Greenfoot dabei.
-*wie heißt der Hintergrund?*
+
 Danach wird auch die Größe der Spielfläche eingestellt.
 Da sich das Spielgeschehen nach oben hin bewegt, muss das Spielfeld wesentlich
 höher als weiter sein. Dafür wird der editor von myWorld geöffnet und im constructor
@@ -43,7 +43,7 @@ zuerst die Breite (500) und dann die Höhe (700) eingestellt.
 
 Als weitere Methode wird prepare () verwendet, die der Welt beim Starten des Spiels
 vorgibt, den Inhalt der Methode prepare (), die darunter steht, vorzubereiten, also alle
-Objekte an die angegebene Stelle zu setzen. Mehr dazu in LINK SCHRITT 3 .
+Objekte an die angegebene Stelle zu setzen. Mehr dazu in [3. Schritt 3](#3) .
 
 ### <a name="2"></a>Schritt 2:
 Nun werden 9 Objekt- Klassen erstellt, die im Spielgeschehen eine Rolle spielen.
