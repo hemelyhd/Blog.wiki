@@ -104,6 +104,8 @@ den dazugehörigen Startpunkten gehören :
 
 Am Beispiel einer Rakete:
 
+<img width="605" alt="bildschirmfoto 2018-11-23 um 18 17 56" src="https://user-images.githubusercontent.com/43174249/48955142-c2d39800-ef4c-11e8-993f-d5ca62047bf3.png">
+
 Zunächst wird die Variable mit unserem Klassennamen der Objekte definiert und dabei
 wird sich auf die jeweilige Actorklasse bezogen, die das Bild gespeichert hat. Mit der
 Bezeichnung „new“ wird dann ein neues Objekt mit dem definierten Bild auf die Welt
