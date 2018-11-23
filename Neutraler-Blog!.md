@@ -278,23 +278,6 @@ Wurst bei Berührung für ein kurzen Moment schneller bewegen lässt. Bei Kontak
 dem Teller am oberen Spielrand erscheint Konfetti und das Spiel ist gewonnen und
 somit vorbei.
 
-### Schritt 1
-Zunächst wird ein Spielhintergrund erstellt auf dem sich die Akteure bewegen können. In
-diesem Fall handelt es sich um einen Weltraumhintergrund. Um diesen einzustellen wird
-in der Klasse von myWorld ein Bild festgelegt. Dieser Hintergrund ist bei den bereits
-vorinstallierten Varianten bei Greenfoot dabei.
-*wie heißt der Hintergrund?*
-Danach wird auch die Größe der Spielfläche eingestellt.
-Da sich das Spielgeschehen nach oben hin bewegt, muss das Spielfeld wesentlich
-höher als weiter sein. Dafür wird der editor von myWorld geöffnet und im constructor
-zuerst die Breite (500) und dann die Höhe (700) eingestellt.
-
-<img width="627" alt="bildschirmfoto 2018-11-23 um 18 17 22" src="https://user-images.githubusercontent.com/43174249/48955119-ac2d4100-ef4c-11e8-8e8d-362969fdb3d5.png">
-
-Als weitere Methode wird prepare () verwendet, die der Welt beim Starten des Spiels
-vorgibt, den Inhalt der Methode prepare (), die darunter steht, vorzubereiten, also alle
-Objekte an die angegebene Stelle zu setzen. Mehr dazu in LINK SCHRITT 3 .
-
 ### Schritt 2
 Nun werden 9 Objekt- Klassen erstellt, die im Spielgeschehen eine Rolle spielen.
 Folgende Klassen sind notwendig :
