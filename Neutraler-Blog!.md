@@ -47,8 +47,6 @@ Objekte an die angegebene Stelle zu setzen. Mehr dazu in [3. Schritt 3](#3) .
 
 ### <a name="2"></a>Schritt 2:
 Nun werden 9 Objekt- Klassen erstellt, die im Spielgeschehen eine Rolle spielen.
-Folgende Klassen sind notwendig :
-*Bild von Klassen*
 Fast alle Klassen sind mit einem Bild eingestellt, das die Klasse im Spiel darstellt.
 Dies sind die Quellen der Bilder der Klassen:
 
@@ -83,6 +81,7 @@ die Methode prepare (), die in 1 schon eingeführt worden ist, wichtig.
 Jede Actor Klasse, die von Anfang an einen festen Startpunkt hat wird hier aufgelistet
 und quasi von der Welt vorbereitet wenn diese erstellt wird. Zu den Actor Klassen mit
 den dazugehörigen Startpunkten gehören :
+
 • —8 Raketen— Rocket:
 
 ◦(10, 500)
@@ -142,17 +141,21 @@ ist dieselbe wie bei der Raketen- Klasse, da die Bewegungsabläufe die gleichen 
 sich auch bei der Programmierung außer der Klassenname nichts.
 <img width="619" alt="bildschirmfoto 2018-11-23 um 18 18 07" src="https://user-images.githubusercontent.com/43174249/48955319-979d7880-ef4d-11e8-8ca9-96ad0c95b038.png">
 
+
 Pan:
+
 In dieser Klasse wird lediglich die Größe des Bildes eingestellt, da der Ort in der myWorld - Klasse
 vorbereitet wird.
 <img width="595" alt="bildschirmfoto 2018-11-23 um 18 18 39" src="https://user-images.githubusercontent.com/43174249/48955337-b3088380-ef4d-11e8-851f-12cca399d71b.png">
 
 
 Würstchen:
+
+
 <img width="622" alt="bildschirmfoto 2018-11-23 um 18 18 49" src="https://user-images.githubusercontent.com/43174249/48955348-c3b8f980-ef4d-11e8-8310-288c40384c32.png">
 
 Die Sausageklasse behinhaltet die beiden Spieler. Auch in dieser Klasse wird zunächst die Größe des
-Actors eingestellt, die bei *Größe liegt . Dann werden in der Act Methode die Bewegungsabläufe
+Actors eingestellt, die bei 40x40 liegt . Dann werden in der Act Methode die Bewegungsabläufe
 eingestellt. Grundsätzlich soll die Wurst sich nicht von alleine bewegen sondern lediglich durch die
 Steuerung des Spielers. Deshalb werden in dieser Klasse die Tasten w,a,d und die Pfeiltasten definiert.
 Dafür werden zunäachst die Variablen deklariert, also quasi Speicherplatz für die Variable reserviert
@@ -207,10 +210,13 @@ geregelt. Der Inhalt der if- Methode wird also nur abgerufen, wenn es noch keine
 <img width="620" alt="bildschirmfoto 2018-11-23 um 18 19 31" src="https://user-images.githubusercontent.com/43174249/48955421-2611fa00-ef4e-11e8-8e97-58239d5593a6.png">
 
 Explosion:
+
 <img width="622" alt="bildschirmfoto 2018-11-23 um 18 19 40" src="https://user-images.githubusercontent.com/43174249/48955460-49d54000-ef4e-11e8-963d-ed082422face.png">
 
 Die Explosion wird in wieder wie gewohnt in einer extra Klasse festgelegt.
+
 Yoda:
+
 Unmittelbar zu dem Vorgang der Kollision gehört also auch das Bild von Yoda, dass dabei erscheint.
 Wann das Objekt wo erscheint, wird wie eben erläutert, in der Sausage Klasse beschrieben. Wie groß
 dieses Bild jedoch sein soll und dass es überhaupt zur Auswahl für die Welt steht wird in der eigenen
@@ -232,8 +238,11 @@ Siehe collision() in Sausage
 Die Aktion der Kollision ist somit programmiert und hat den oben genannten Ablauf. Nun ist geregelt,
 dass sich die Spieler mit den Würsten überhaupt bewegen können und was passiert, wenn eine Wurst
 mit einer Rakete in Kontakt gerät. Bis zum Ende des Spiels sind also alle Methoden gesetzt.
+
 Das Ende
+
 Plate:
+
 Obwohl der Teller ein statisches Objekt ist, was sich die ganze Zeit an einer Stelle aufhält,
 hat er trotzdem die Aufgabe, zu prüfen, wann eine Wurst den Teller berührt, denn dann soll ein
 Konfettiregen erscheinen. Dieses Konfetti wird mithilfe einer if-Schleife in der Act-Methode erzeugt.
@@ -244,6 +253,7 @@ verwendet. Also erscheint das Objekt eben nur, wenn der Befehl
 hadParty = true also wahr ist.
 
 Confetti:
+
 Da die Aktion in der Plate-Klasse beschrieben wird, wird hier lediglich das Bild des Objektes eingeführt.
 
 
@@ -306,7 +316,7 @@ pan
 
 • Yoda (Yoda) ~ https://de.kisspng.com/png-icsmru/
 
-• Explosion (Eyplosion) ~ http://deathbattle.wikia.com/wiki/File:Explosion.png
+• Explosion (Explosion) ~ http://deathbattle.wikia.com/wiki/File:Explosion.png
 
 • Konfetti ( Confetti) ~ http://aphmau.wikia.com/wiki/File:Events_Confetti.png
 
@@ -373,7 +383,9 @@ mit einer konstanten Geschwindigkeit quer über den Bildschirm bewegen. Diese Ge
 mit move (2) festgelegt. Wenn sie den Rand berühren sollen sie sich dann in die andere Richtung
 zurückbewegen, was mit der if- Methode geregelt wird, die besagt, dass wenn eine Rakete den Rand
 berührt sich um 90 Grad dreht.
+
 Bullet:
+
 Wie in dem nächsten Abschnitt noch näher erläutert gibt es einen möglichen Powerboost, der in der
 Klasse „Bullet“ eingeführt wird. Da jedoch die Funktion in der Sausage Klasse schon deklariert wird, ist
 diese Klasse nur zum Festlegen der Größe des Objektes von 95 x 65, der gleiche. Die Vorgehensweise
@@ -382,12 +394,14 @@ sich auch bei der Programmierung außer der Klassenname nichts.
 <img width="619" alt="bildschirmfoto 2018-11-23 um 18 18 07" src="https://user-images.githubusercontent.com/43174249/48955319-979d7880-ef4d-11e8-8ca9-96ad0c95b038.png">
 
 Pan:
+
 In dieser Klasse wird lediglich die Größe des Bildes eingestellt, da der Ort in der myWorld - Klasse
 vorbereitet wird.
 <img width="595" alt="bildschirmfoto 2018-11-23 um 18 18 39" src="https://user-images.githubusercontent.com/43174249/48955337-b3088380-ef4d-11e8-851f-12cca399d71b.png">
 
 
 Würstchen:
+
 <img width="622" alt="bildschirmfoto 2018-11-23 um 18 18 49" src="https://user-images.githubusercontent.com/43174249/48955348-c3b8f980-ef4d-11e8-8310-288c40384c32.png">
 
 Die Sausageklasse behinhaltet die beiden Spieler. Auch in dieser Klasse wird zunächst die Größe des
